@@ -2,9 +2,9 @@
 
 [双屏放映室](https://longyun001.github.io/pelican-ride-benchmark/) · [DS 与 GLM 对比](https://longyun001.github.io/pelican-ride-benchmark/?a=ds&b=glm) · [晴日 SVG](https://longyun001.github.io/pelican-ride-benchmark/?a=day&view=solo)
 
-| 潮汐夜骑 | 月光海岸线 |
-| --- | --- |
-| ![潮汐夜骑](previews/gpt.jpg) | ![月光海岸线](previews/kimi.jpg) |
+| 潮汐夜骑 | 月光海岸线 | 晴日骑行 |
+| :---: | :---: | :---: |
+| [![潮汐夜骑](previews/gpt.jpg)](previews/gpt.jpg) | [![月光海岸线](previews/kimi.jpg)](previews/kimi.jpg) | [![晴日骑行](previews/day.jpg)](previews/day.jpg) |
 
 在 A、B 两个窗口分别选片，或选择要替换的画面后点击缩略图。点击原版可单独操作镜头。分享按钮会保留作品组合和单双屏布局，不保存各自的播放时间及镜头。重播会重新载入，两个画面独立计时。
 
