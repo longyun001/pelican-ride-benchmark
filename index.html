@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>鹈鹕骑行 · AI 动画对比放映室</title>
+<meta name="description" content="并排观看七种鹈鹕海岸夜骑动画，切换视角，对比骑行动作、镜头与海面光影。">
+<link rel="icon" href="bird.svg"><link rel="stylesheet" href="site.css"><script defer src="site.js"></script>
+</head><body>
+<header><div><strong><img src="bird.svg" width="42" alt="">PELICAN <i>RIDE</i></strong><nav><button id="about">作品说明</button><a href="https://github.com/longyun001/pelican-ride-benchmark">GitHub ↗</a></nav></div></header>
+<main>
+<section class="intro"><div><small>COASTAL SERIES　 /　 01</small><h1>鹈鹕骑行<span>.</span></h1><p>同一只鹈鹕，七场海岸夜骑。对比不同 AI 生成的动作、镜头与光影。</p></div>
+<div class="tools"><div class="toggle"><button id="pair">◫　双屏</button><button id="solo">□　单屏</button></div><button id="restart">↻　重播</button></div></section>
+<section id="stage" aria-label="动画放映区"></section>
+<section class="library"><div class="row"><h2>作品选择 <small>08</small></h2><div class="targets">替换画面 <button id="left">A</button><button id="right">B</button></div></div><div id="list"></div></section>
+<footer><span>点击缩略图换片，在画面内操作原版镜头。卡顿时可切换单屏。</span><button id="copy">复制当前组合链接 ↗</button></footer>
+</main>
+<dialog><form method="dialog"><button aria-label="关闭">×</button></form><h2>关于这组动画</h2>
+<p>五个版本沿用原始文件或快捷方式上的模型标签。另两版仅能确认来自 WorkBuddy，分别编号 01、02。日间 SVG 作为附加作品展示。</p>
+<p>各版保留原有镜头、节奏和交互。重播会重新加载当前作品，加载速度与动画时钟各自独立。可对比脚蹼与踏板是否贴合、车轮转动与路面速度是否一致，以及海面反光是否随镜头变化。</p>
+<p>没有统一的生成参数或可核实的完整提示词，标签也未经模型厂商确认。本站仅供视觉比较。夜骑版本需要 WebGL，设备性能会影响帧率。</p></dialog>
+</body></html>
