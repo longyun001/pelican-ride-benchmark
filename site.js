@@ -2,7 +2,7 @@ const works=[
  ['gpt','GPT 6.2A','潮汐夜骑'],['kimi','Kim 3.1P','月光海岸线'],
  ['ds','DS 4.1F','鹈鹕夜骑'],['glm','GLM 5.4','夜骑海岸线'],
  ['g4h','G4H','夜海骑行'],['wb1','WorkBuddy 01','未标注 · 夜雾'],
- ['wb2','WorkBuddy 02','未标注 · 海线'],['moon','月湾夜行','Moonlit Ride'],['day','SVG 特别篇','晴日海岸']
+ ['wb2','WorkBuddy 02','未标注 · 海线'],['moon','gpt-6.3astra','月湾夜行'],['day','SVG 特别篇','晴日海岸']
 ];
 const $=s=>document.querySelector(s), stage=$('#stage'),params=new URLSearchParams(location.search);
 const ids=works.map(w=>w[0]), selected=['a','b'].map((k,i)=>ids.includes(params.get(k))?params.get(k):ids[i]);
