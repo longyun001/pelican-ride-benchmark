@@ -8,6 +8,12 @@
 
 在 A、B 两个窗口分别选片，或选择要替换的画面后点击缩略图。点击原版可单独操作镜头。分享按钮会保留作品组合和单双屏布局，不保存各自的播放时间及镜头。重播会重新载入，两个画面独立计时。
 
+## [月湾夜行 · 单屏观看](https://longyun001.github.io/pelican-ride-benchmark/?a=moon&view=solo)
+
+[![月湾夜行 · 海岸跟拍](previews/moon.jpg)](https://longyun001.github.io/pelican-ride-benchmark/?a=moon&view=solo)
+
+月光在海面上铺出一条银亮的路，鹈鹕的红围巾在深蓝夜色里格外醒目。车筐里的小鱼探出头来，像是也想吹吹海风。
+
 ## 作品索引
 
 | 路径 | 本地标签 | 画面 |
@@ -19,6 +25,7 @@
 | rides/g4h | g4h | 夜海骑行，已合并相同副本 |
 | rides/wb1 | WorkBuddy 01，模型未知 | Pelican Nocturne |
 | rides/wb2 | WorkBuddy 02，模型未知 | 夜骑 · 海线 |
+| rides/moon | Moonlit Ride，模型未知 | 月湾夜行 |
 | rides/day | 模型未知，日间特别篇 | SVG 海滨骑行 |
 
 标签来自文件名和快捷方式，未独立验证模型身份。生成条件、提示词和耗时未统一记录，因此只做视觉比较，不作模型排名。可以观察车轮与路面是否同步，脚蹼是否跟随踏板，以及转动镜头时灯光、阴影和海面反光的变化。
